@@ -278,6 +278,183 @@ https://t2.tvmak.com/tv/DASMATV.m3u8
 https://t2.tvmak.com/tv/SHOTATV.m3u8
 #EXTINF:-1 tvg-name="PRO1 TV" group-title="Balkan",PRO1 TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/nng-gki-l1j-n1z/index.m3u8
+
+#EXTM3U
+#EXTINF:-1 tvg-id="13thstreet.de" tvg-name="DE| 13TH STREET HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/13th_street.png" group-title="GERMANY | OTT",DE| 13TH STREET HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396195
+#EXTINF:-1 tvg-id="3sat.de" tvg-name="DE| 3SAT HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/3_sat.png" group-title="GERMANY | OTT",DE| 3SAT HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396196
+#EXTINF:-1 tvg-id="axn.de" tvg-name="DE| AXN BLACK" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/AXN_BLACK.png" group-title="GERMANY | OTT",DE| AXN BLACK
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396197
+#EXTINF:-1 tvg-id="arte.de" tvg-name="DE| ARTE HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/arte.png" group-title="GERMANY | OTT",DE| ARTE HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396198
+#EXTINF:-1 tvg-id="dmax.de" tvg-name="DE| DMAX" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/dmaxx.png" group-title="GERMANY | OTT",DE| DMAX
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396199
+#EXTINF:-1 tvg-id="" tvg-name="DE| KINOWELT" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/kinowelt.png" group-title="GERMANY | OTT",DE| KINOWELT
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396192
+#EXTINF:-1 tvg-id="" tvg-name="DE| KABEL EINS HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/kabel_eins.png" group-title="GERMANY | OTT",DE| KABEL EINS HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396191
+#EXTINF:-1 tvg-id="" tvg-name="DE| PHOENIX" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/phoenix.png" group-title="GERMANY | OTT",DE| PHOENIX
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396190
+#EXTINF:-1 tvg-id="" tvg-name="DE| PRO 7 MAXX HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/pro_7_maxx.png" group-title="GERMANY | OTT",DE| PRO 7 MAXX HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396189
+#EXTINF:-1 tvg-id="" tvg-name="DE| PRO 7 HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/pro_7.png" group-title="GERMANY | OTT",DE| PRO 7 HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396188
+#EXTINF:-1 tvg-id="" tvg-name="DE| PRO 7 FUN" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/pro7-fun.png" group-title="GERMANY | OTT",DE| PRO 7 FUN
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396187
+#EXTINF:-1 tvg-id="" tvg-name="DE| RTL 2 HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/rtl_zwei.png" group-title="GERMANY | OTT",DE| RTL 2 HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396186
+#EXTINF:-1 tvg-id="" tvg-name="DE| RTL HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/rtl.png" group-title="GERMANY | OTT",DE| RTL HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396185
+#EXTINF:-1 tvg-id="" tvg-name="DE| RTL LIVING" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/rtl_living_de.png" group-title="GERMANY | OTT",DE| RTL LIVING
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396184
+#EXTINF:-1 tvg-id="" tvg-name="DE| NITRO HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/nitro.png" group-title="GERMANY | OTT",DE| NITRO HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396183
+#EXTINF:-1 tvg-id="" tvg-name="DE| NITRO FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/nitro.png" group-title="GERMANY | OTT",DE| NITRO FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396182
+#EXTINF:-1 tvg-id="" tvg-name="DE| RTL UP" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/rtl_up.png" group-title="GERMANY | OTT",DE| RTL UP
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396181
+#EXTINF:-1 tvg-id="" tvg-name="DE| ROMANCE TV" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/romance_tv.png" group-title="GERMANY | OTT",DE| ROMANCE TV
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396180
+#EXTINF:-1 tvg-id="" tvg-name="DE| SIXX FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sixx.png" group-title="GERMANY | OTT",DE| SIXX FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396179
+#EXTINF:-1 tvg-id="" tvg-name="DE| SWR BW" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/swr_bw.png" group-title="GERMANY | OTT",DE| SWR BW
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396178
+#EXTINF:-1 tvg-id="" tvg-name="DE| SPIEGEL GESCHICHTE" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/spiegel_geschichte.png" group-title="GERMANY | OTT",DE| SPIEGEL GESCHICHTE
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396177
+#EXTINF:-1 tvg-id="" tvg-name="DE| SUPER RTL - TOGGO" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/super_rtl.png" group-title="GERMANY | OTT",DE| SUPER RTL - TOGGO
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396176
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY SYFY FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sky_syfy.png" group-title="GERMANY | OTT",DE| SKY SYFY FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396175
+#EXTINF:-1 tvg-id="" tvg-name="DE| TLC" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/tlc.png" group-title="GERMANY | OTT",DE| TLC
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396174
+#EXTINF:-1 tvg-id="" tvg-name="DE| WARNER TV COMEDY FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/Warner_TV_Comedy.png" group-title="GERMANY | OTT",DE| WARNER TV COMEDY FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396173
+#EXTINF:-1 tvg-id="" tvg-name="DE| WARNER TV FILM FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/Warner_TV_Film.png" group-title="GERMANY | OTT",DE| WARNER TV FILM FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396172
+#EXTINF:-1 tvg-id="" tvg-name="DE| WARNER TV SERIE FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/WarnerTV_Serie.png" group-title="GERMANY | OTT",DE| WARNER TV SERIE FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396171
+#EXTINF:-1 tvg-id="" tvg-name="DE| TELE 5" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/tele_5.png" group-title="GERMANY | OTT",DE| TELE 5
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396170
+#EXTINF:-1 tvg-id="" tvg-name="DE| UNIVERSAL TV" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/universal_tv.png" group-title="GERMANY | OTT",DE| UNIVERSAL TV
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396169
+#EXTINF:-1 tvg-id="" tvg-name="DE| VOX HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/vox.png" group-title="GERMANY | OTT",DE| VOX HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396168
+#EXTINF:-1 tvg-id="" tvg-name="DE| ZDF NEO HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/ZDFNEO.png" group-title="GERMANY | OTT",DE| ZDF NEO HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396167
+#EXTINF:-1 tvg-id="" tvg-name="DE| ZDF INFO" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/zdf_info.png" group-title="GERMANY | OTT",DE| ZDF INFO
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396166
+#EXTINF:-1 tvg-id="" tvg-name="DE| SAT 1 GOLD FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sat_1_gold.png" group-title="GERMANY | OTT",DE| SAT 1 GOLD FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396165
+#EXTINF:-1 tvg-id="" tvg-name="AT: PULS 4 AUSTRIA HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/puls4_austria.png" group-title="GERMANY | OTT",AT: PULS 4 AUSTRIA HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396164
+#EXTINF:-1 tvg-id="" tvg-name="AT: ORF 1 HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/orf1.png" group-title="GERMANY | OTT",AT: ORF 1 HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396163
+#EXTINF:-1 tvg-id="" tvg-name="AT: ORF 2 HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/orf2.png" group-title="GERMANY | OTT",AT: ORF 2 HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396162
+#EXTINF:-1 tvg-id="" tvg-name="AT: ORF III HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/orf3_austria.png" group-title="GERMANY | OTT",AT: ORF III HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396161
+#EXTINF:-1 tvg-id="" tvg-name="AT: ATV HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/atv_austria.png" group-title="GERMANY | OTT",AT: ATV HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396160
+#EXTINF:-1 tvg-id="" tvg-name="AT: ATV 2 HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/atv2_austria.png" group-title="GERMANY | OTT",AT: ATV 2 HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396159
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY ONE FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/Sky_1.png" group-title="GERMANY | OTT",DE| SKY ONE FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396158
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY CINEMA PREMIERE HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sky_cinema_premiere.png" group-title="GERMANY | OTT",DE| SKY CINEMA PREMIERE HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396157
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY CINEMA FAMILY FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sky_cinema_family.png" group-title="GERMANY | OTT",DE| SKY CINEMA FAMILY FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396156
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY CINEMA ACTION HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sky_cinema_action.png" group-title="GERMANY | OTT",DE| SKY CINEMA ACTION HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396155
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY CINEMA CLASSICS FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sky_classics.png" group-title="GERMANY | OTT",DE| SKY CINEMA CLASSICS FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396154
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY KRIMI" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sky_krimi.png" group-title="GERMANY | OTT",DE| SKY KRIMI
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396153
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY CINEMA ATLANTIC HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sky_atlantic.png" group-title="GERMANY | OTT",DE| SKY CINEMA ATLANTIC HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396152
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY SPORT GOLF HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/skySportGolf.png" group-title="GERMANY | OTT",DE| SKY SPORT GOLF HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396151
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY CRIME FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/skyCrime.png" group-title="GERMANY | OTT",DE| SKY CRIME FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396150
+#EXTINF:-1 tvg-id="" tvg-name="DE| ECHT JETZT" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/echtJetzt.png" group-title="GERMANY | OTT",DE| ECHT JETZT
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396149
+#EXTINF:-1 tvg-id="" tvg-name="DE| BIBEL TV IMPULS" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/BibelTV_impuls.png" group-title="GERMANY | OTT",DE| BIBEL TV IMPULS
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396148
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY SPORT F1 FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/skySportF1.png" group-title="GERMANY | OTT",DE| SKY SPORT F1 FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396145
+#EXTINF:-1 tvg-id="" tvg-name="DE| ESPORTS1" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/esports1.png" group-title="GERMANY | OTT",DE| ESPORTS1
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396144
+#EXTINF:-1 tvg-id="" tvg-name="DE| WELT DER WUNDER" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/welt_der_wunder.png" group-title="GERMANY | OTT",DE| WELT DER WUNDER
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396143
+#EXTINF:-1 tvg-id="" tvg-name="DE| DISCOVERY CHANNEL HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/discovery_channel.png" group-title="GERMANY | OTT",DE| DISCOVERY CHANNEL HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396135
+#EXTINF:-1 tvg-id="" tvg-name="DE| NATIONAL GEOGRAPHIC FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/national_geographic.png" group-title="GERMANY | OTT",DE| NATIONAL GEOGRAPHIC FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396134
+#EXTINF:-1 tvg-id="" tvg-name="DE| NAT GEO WILD HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/national_geo_wild.png" group-title="GERMANY | OTT",DE| NAT GEO WILD HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396133
+#EXTINF:-1 tvg-id="" tvg-name="DE| NAT GEO WILD FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/national_geo_wild.png" group-title="GERMANY | OTT",DE| NAT GEO WILD FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396132
+#EXTINF:-1 tvg-id="" tvg-name="DE| NATIONAL GEOGRAPHIC HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/national_geographic.png" group-title="GERMANY | OTT",DE| NATIONAL GEOGRAPHIC HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396131
+#EXTINF:-1 tvg-id="" tvg-name="DE| NTV FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/ntv.png" group-title="GERMANY | OTT",DE| NTV FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396130
+#EXTINF:-1 tvg-id="" tvg-name="DE| PRO 7 FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/pro_7.png" group-title="GERMANY | OTT",DE| PRO 7 FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396129
+#EXTINF:-1 tvg-id="" tvg-name="DE| PRO 7 MAXX FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/pro_7_maxx.png" group-title="GERMANY | OTT",DE| PRO 7 MAXX FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396128
+#EXTINF:-1 tvg-id="" tvg-name="DE| RTL 2 FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/rtl_zwei.png" group-title="GERMANY | OTT",DE| RTL 2 FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396127
+#EXTINF:-1 tvg-id="" tvg-name="DE| RTL CRIME FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/rtl_crime.png" group-title="GERMANY | OTT",DE| RTL CRIME FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396126
+#EXTINF:-1 tvg-id="" tvg-name="DE| RTL FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/rtl.png" group-title="GERMANY | OTT",DE| RTL FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396125
+#EXTINF:-1 tvg-id="" tvg-name="DE| RTL PASSION" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/rtl_passion.png" group-title="GERMANY | OTT",DE| RTL PASSION
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396124
+#EXTINF:-1 tvg-id="" tvg-name="DE| SAT 1 EMOTIONS" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sat_1_emotions.png" group-title="GERMANY | OTT",DE| SAT 1 EMOTIONS
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396123
+#EXTINF:-1 tvg-id="" tvg-name="DE| SAT 1 FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sat_1.png" group-title="GERMANY | OTT",DE| SAT 1 FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396122
+#EXTINF:-1 tvg-id="" tvg-name="DE| SAT 1 HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sat_1.png" group-title="GERMANY | OTT",DE| SAT 1 HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396121
+#EXTINF:-1 tvg-id="" tvg-name="DE| DF1" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/DF1.png" group-title="GERMANY | OTT",DE| DF1
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396120
+#EXTINF:-1 tvg-id="" tvg-name="DE| SIXX HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sixx.png" group-title="GERMANY | OTT",DE| SIXX HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396119
+#EXTINF:-1 tvg-id="" tvg-name="DE| ZDF HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/zdf.png" group-title="GERMANY | OTT",DE| ZDF HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396118
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY CINEMA HIGHLIGHTS HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/skyCinema-Highlights.png" group-title="GERMANY | OTT",DE| SKY CINEMA HIGHLIGHTS HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396117
+#EXTINF:-1 tvg-id="" tvg-name="DE| WELT" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/welt.png" group-title="GERMANY | OTT",DE| WELT
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396116
+#EXTINF:-1 tvg-id="" tvg-name="DE| FIX UND FOXI" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/Fix_and_Fox.png" group-title="GERMANY | OTT",DE| FIX UND FOXI
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396115
+#EXTINF:-1 tvg-id="" tvg-name="DE| CRIME+ INVESTIGATION" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/Crime_and_Investigation.png" group-title="GERMANY | OTT",DE| CRIME+ INVESTIGATION
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396113
+#EXTINF:-1 tvg-id="" tvg-name="DE| HISTORY HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/history.png" group-title="GERMANY | OTT",DE| HISTORY HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396112
+#EXTINF:-1 tvg-id="" tvg-name="DE| N24 DOKU" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/n24_doku.png" group-title="GERMANY | OTT",DE| N24 DOKU
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396111
+#EXTINF:-1 tvg-id="" tvg-name="DE| KABEL EINS DOKU FHD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/kabel_1_doku.png" group-title="GERMANY | OTT",DE| KABEL EINS DOKU FHD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396110
+#EXTINF:-1 tvg-id="" tvg-name="|DE| KABEL EINS CLASSICS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kabel-eins-classics-de.png" group-title="GERMANY | OTT",DE| KABEL EINS CLASSICS HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/435713
+#EXTINF:-1 tvg-id="" tvg-name="DE| DISNEY CHANNEL" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/disney_channel.png" group-title="GERMANY | OTT",DE| DISNEY CHANNEL
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396109
+#EXTINF:-1 tvg-id="" tvg-name="DE| TOGGO PLUS" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/toggo_plus.png" group-title="GERMANY | OTT",DE| TOGGO PLUS
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396108
+#EXTINF:-1 tvg-id="" tvg-name="DE| CARTOON NETWORK" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/cartoon_network.png" group-title="GERMANY | OTT",DE| CARTOON NETWORK
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396107
+#EXTINF:-1 tvg-id="" tvg-name="DE| DELUXE MUSIC" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/delux_music.png" group-title="GERMANY | OTT",DE| DELUXE MUSIC
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396106
+#EXTINF:-1 tvg-id="" tvg-name="DE| NICKELODEON - COMEDY CENTRAL+1" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/nick-cc1.png" group-title="GERMANY | OTT",DE| NICKELODEON - COMEDY CENTRAL+1
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396105
+#EXTINF:-1 tvg-id="" tvg-name="DE| KIKA" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/kika.png" group-title="GERMANY | OTT",DE| KIKA
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396104
+#EXTINF:-1 tvg-id="" tvg-name="DE| SKY SPORT NEWS HD" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sky_sport_news.png" group-title="GERMANY | OTT",DE| SKY SPORT NEWS HD
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396103
+#EXTINF:-1 tvg-id="" tvg-name="DE| SPORT1" tvg-logo="http://sltv-icon.cms-s.com//logo/germanynew/sport1.png" group-title="GERMANY | OTT",DE| SPORT1
+http://fr.magtr.cc:8080/2275922475414976/2275922475414976/396102
+
 #EXTINF:-1 tvg-name="Das Erste HD" tvg-id="DasErste.de" group-title="Vollprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/daserstehd.png",Das Erste HD
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="One.de" group-title="ARD",ONE HD
